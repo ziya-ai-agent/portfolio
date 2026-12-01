@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ziyoviddinning shaxsiy portfoliosi: SMM, Reels ssenariylari va video montaj.">
+  <title>Ziyoviddin — Shaxsiy portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a href="#asosiy">Asosiy mazmunga o‘tish</a>
+
+  <header>
+    <nav aria-label="Asosiy menyu">
+      <a href="#hero">Ziyoviddin</a>
+      <button type="button" class="menu-toggle" aria-controls="nav-links" aria-expanded="false" hidden>
+        <span aria-hidden="true">☰</span>
+        <span class="menu-label">Menyuni ochish</span>
+      </button>
+      <ul id="nav-links">
+        <li><a href="#hero">Bosh sahifa</a></li>
+        <li><a href="#men-haqimda">Men haqimda</a></li>
+        <li><a href="#loyihalar">Loyihalar</a></li>
+        <li><a href="#boglanish">Bog‘lanish</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="asosiy">
+    <section id="hero" aria-labelledby="hero-sarlavha">
+      <h1 id="hero-sarlavha">Ziyoviddin</h1>
+      <p>SMM mutaxassisi · Reels ssenariynavisi · Video montajchi</p>
+      <p>Bizneslar uchun ijtimoiy tarmoq kontenti, Reels ssenariylari va videolar tayyorlayman.</p>
+      <a href="#boglanish">Bog‘lanish</a>
+    </section>
+
+    <section id="men-haqimda" aria-labelledby="haqimda-sarlavha">
+      <h2 id="haqimda-sarlavha">Men haqimda</h2>
+      <p>Men Ziyoviddinman. SMM bilan shug‘ullanaman, Reels uchun ssenariy yozaman va videolarni montaj qilaman. AI agentlarini o‘z ishimda qo‘llashni o‘rganyapman.</p>
+    </section>
+
+    <section id="loyihalar" aria-labelledby="loyihalar-sarlavha">
+      <h2 id="loyihalar-sarlavha">Loyihalar</h2>
+      <p>Quyidagi kartalar namuna. Haqiqiy loyiha nomlari, tavsiflari va havolalari keyin qo‘shiladi.</p>
+      <div class="loyiha-kartalari">
+        <article class="loyiha-kartasi">
+          <h3>SMM loyihasi — namuna</h3>
+          <p>Bu yerga loyiha maqsadi va unda bajarilgan ishlar haqida qisqa tavsif yoziladi.</p>
+          <p><strong>Yo‘nalish:</strong> SMM va kontent rejalashtirish.</p>
+        </article>
+        <article class="loyiha-kartasi">
+          <h3>Reels ssenariysi — namuna</h3>
+          <p>Bu yerga video mavzusi, ssenariy g‘oyasi va loyiha tafsilotlari yoziladi.</p>
+          <p><strong>Yo‘nalish:</strong> Qisqa video uchun ssenariy.</p>
+        </article>
+        <article class="loyiha-kartasi">
+          <h3>Video montaj — namuna</h3>
+          <p>Bu yerga montaj qilingan video va unda bajarilgan ishlar haqida yoziladi.</p>
+          <p><strong>Yo‘nalish:</strong> Video montaj.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="boglanish" aria-labelledby="boglanish-sarlavha">
+      <h2 id="boglanish-sarlavha">Bog‘lanish</h2>
+      <p>Hamkorlik uchun quyidagi aloqa usullaridan foydalanishingiz mumkin.</p>
+      <!-- Haqiqiy aloqa ma’lumotlari berilgach, bu namuna havolalarni almashtiring. -->
+      <address>
+        <ul>
+          <li><a href="https://t.me/USERNAME">Telegram — namuna, hali sozlanmagan</a></li>
+          <li><a href="mailto:ism@example.com">Email — namuna, hali sozlanmagan</a></li>
+        </ul>
+      </address>
+      <form id="contact-form" aria-describedby="form-note">
+        <p id="form-note">Bu namuna forma. Xabar serverga yoki emailga yuborilmaydi.</p>
+        <label for="contact-name">Ismingiz</label>
+        <input id="contact-name" name="name" autocomplete="name" required maxlength="100">
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="254">
+        <label for="contact-message">Xabaringiz</label>
+        <textarea id="contact-message" name="message" rows="5" required maxlength="3000"></textarea>
+        <button type="submit" disabled>Yuborish</button>
+        <noscript>Forma namunasini sinash uchun JavaScript’ni yoqing.</noscript>
+        <p id="form-status" role="status" aria-live="polite" aria-atomic="true"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ziyoviddin — Shaxsiy portfolio</p>
+    <a href="#hero">Yuqoriga qaytish</a>
+  </footer>
+</body>
+</html>
